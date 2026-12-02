@@ -1,4 +1,6 @@
 // Bubble sort algorithm
+// Sorting an array in ascending order
+
 void bubble_sort(int a[], int n)
 {
     for (int i = 0; i < n - 1; i++)

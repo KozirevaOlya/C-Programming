@@ -1,6 +1,8 @@
 // Bubble sort algorithm
 // Sorting an array in ascending order
 
+#include <stdio.h>
+
 void bubble_sort(int a[], int n)
 {
     for (int i = 0; i < n - 1; i++)
@@ -15,4 +17,14 @@ void bubble_sort(int a[], int n)
             }
         }
     }
+}
+
+int main(void)
+{
+    int a[] = {4, 2};
+    int n = sizeof(a) / sizeof(a[0]);
+
+    bubble_sort(a, n);
+
+    return 0;
 }
